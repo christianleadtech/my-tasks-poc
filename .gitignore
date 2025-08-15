@@ -1,0 +1,64 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+/dist/
+/build/
+.next/
+.out/
+coverage/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# VSCode
+.vscode/
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+*.local
+*.swp
+*.swo
+
+# Monorepo
+apps/*/node_modules/
+apps/*/.next/
+apps/*/dist/
+apps/*/build/
+packages/*/node_modules/
+
+# Test
+*.test.ts.snap
+*.test.js.snap
+
+# IDE
+.idea/
+*.iml
+
+# Checkpoints and backups
+*.checkpoint-*
+*~
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# API
+apps/api/.env
+
+# Web
+apps/web/.env
